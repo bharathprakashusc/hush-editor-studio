@@ -41,3 +41,25 @@ Ranked for this prototype's work, based on December 12 research and local trials
 5. **Static publication.** GitHub Pages serves the client build. No production credentials, model calls, or document uploads to a service are needed. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
 
 The prototype centers on behavioral fidelity, readable typography, and short task paths. A dedicated drawing tool or a high-fidelity promotional illustration would add little evidence about whether a reviewer can complete the task.
+
+## Published build checks
+
+The team review build passed a browser walkthrough against its public GitHub Pages URL.
+
+| Check | Observed result |
+| --- | --- |
+| Hub command | Queue summary reported the sample findings. Entering the agreement title opened that document. |
+| Decisions and approval | Redacting the name and phone while keeping the email produced the expected text preview. The agreement then appeared in the Approved queue. |
+| File import | A generated text-based PDF and a TXT fixture each opened in the deployed editor and produced the expected email finding. |
+| Secondary destinations | Applying a template created an editable draft. Selecting a member showed their role. The meeting agenda opened its notes. |
+| Keyboard | Workspace search accepted a query, reported zero matches, and closed on Escape. |
+| Responsive layout | Hub, editor, library, templates, team, and calls fit at 320, 390, 768, 1024, and 1440 CSS pixels without page-level horizontal overflow. |
+| Runtime | The walkthrough completed without uncaught page errors. |
+
+### Agent Hub
+
+![Agent Hub with its workspace conversation, review queue, and document preview](docs/agent-hub.png)
+
+### Document review
+
+![Document review with visible Redact and Keep actions for each finding](docs/document-review.png)
